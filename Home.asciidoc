@@ -1,0 +1,3 @@
+Welcome to the Quora-Question-Pairs-Kaggle-RedundancyChecker wiki!
+
+Pretty much sums up the concepts. "Link here": https://engineering.quora.com/Semantic-Question-Matching-with-Deep-Learning
